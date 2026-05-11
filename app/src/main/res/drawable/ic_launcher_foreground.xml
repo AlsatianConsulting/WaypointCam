@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:insetLeft="25dp"
+        android:insetTop="25dp"
+        android:insetRight="25dp"
+        android:insetBottom="25dp">
+        <bitmap
+            android:gravity="fill"
+            android:src="@drawable/waypointcam_orange_e87722"
+            android:antialias="true"
+            android:filter="true" />
+    </item>
+</layer-list>
