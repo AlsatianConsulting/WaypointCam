@@ -1,0 +1,33 @@
+# Android/Gradle
+.gradle/
+.kotl*/
+**/build/
+
+# Local SDK config
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Temp
+/tmp/
+tmp/
+
+# Logs
+*.log
+
+# Generated local artifacts kept outside source control
+device_screens/
+release_artifacts/
+points.csv
+points.kml
+points.kmz
+points8.kmz
+
+# Continuity transfer packages
+continuity/packages/*
+!continuity/packages/.gitkeep
