@@ -229,7 +229,7 @@ Export files (CSV, KML, KMZ) are written to the user-selected save folder or sys
 
 ## Screenshots
 
-Screenshots are in `docs/wiki/screenshots/` (GPS-spoofed reference captures from Pixel 7):
+Screenshots are in `docs/wiki/screenshots/` (captured on Android's emulator, positioned at a public landmark):
 
 ### Camera — Photo Mode
 
